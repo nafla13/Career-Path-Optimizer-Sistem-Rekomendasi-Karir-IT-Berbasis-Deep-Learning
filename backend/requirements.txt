@@ -1,0 +1,10 @@
+tensorflow-cpu>=2.16.1
+fastapi>=0.104
+uvicorn>=0.24
+pydantic>=2.0
+numpy>=1.24
+deep-translator
+python-multipart
+pyjwt>=2.4.0
+bcrypt>=4.0.0
+sqlalchemy>=2.0.0
