@@ -3,7 +3,8 @@
  * Handles communication with the FastAPI backend for resume analysis and auth.
  */
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+const rawApiBase = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+const API_BASE = rawApiBase.endsWith('/') ? rawApiBase.slice(0, -1) : rawApiBase
 
 // Helper to get stored auth token
 const getToken = () => localStorage.getItem('token')
