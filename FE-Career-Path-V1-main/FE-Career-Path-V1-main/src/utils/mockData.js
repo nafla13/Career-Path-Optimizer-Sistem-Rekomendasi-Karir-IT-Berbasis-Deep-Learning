@@ -94,10 +94,148 @@ export const classificationBreakdown = [
   { label:'Data Science',          score:38 },
 ]
 
-export const recommendedOptimizations = [
-  { icon:'☁️', title:'AWS Certified Solutions Architect', desc:'Bridges gap to Cloud/DevOps trajectories.' },
-  { icon:'🧠', title:'Advanced ML Specialization',       desc:'Strengthens AI Engineer classification.' },
-]
+export const CAREER_RECOMMENDATIONS = {
+  "ai engineer": [
+    { icon: '🧠', title: 'Deep Learning Specialization (Coursera)', desc: 'Master deep learning, neural networks, and computer vision.', url: 'https://www.coursera.org/specializations/deep-learning' },
+    { icon: '🏆', title: 'TensorFlow Developer Certificate', desc: 'Get official certification to showcase your TensorFlow expertise.', url: 'https://www.tensorflow.org/certificate' }
+  ],
+  "machine learning engineer": [
+    { icon: '🧠', title: 'Deep Learning Specialization (Coursera)', desc: 'Master deep learning, neural networks, and computer vision.', url: 'https://www.coursera.org/specializations/deep-learning' },
+    { icon: '🏆', title: 'TensorFlow Developer Certificate', desc: 'Get official certification to showcase your TensorFlow expertise.', url: 'https://www.tensorflow.org/certificate' }
+  ],
+  "backend developer": [
+    { icon: '⚙️', title: 'Meta Backend Developer Certificate', desc: 'Learn backend frameworks, APIs, databases, and servers.', url: 'https://www.coursera.org/professional-certificates/meta-back-end-developer' },
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' }
+  ],
+  "python developer": [
+    { icon: '🐍', title: 'Google IT Automation with Python', desc: 'Learn Python programming, Git, and automation scripting.', url: 'https://www.coursera.org/professional-certificates/google-it-automation' },
+    { icon: '⚙️', title: 'Django & FastAPI Development (Coursera)', desc: 'Build scalable web APIs with Django and FastAPI.', url: 'https://www.coursera.org/specializations/django' }
+  ],
+  "java developer": [
+    { icon: '☕', title: 'Spring Boot & Microservices Course', desc: 'Learn Spring Boot, Spring Cloud, and microservices.', url: 'https://www.coursera.org/learn/spring-framework' },
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' }
+  ],
+  "dotnet developer": [
+    { icon: '💻', title: 'C# & .NET Core Development', desc: 'Learn modern C# and enterprise development with .NET.', url: 'https://learn.microsoft.com/en-us/training/paths/csharp-first-steps/' },
+    { icon: '☁️', title: 'Microsoft Certified: Azure Developer', desc: 'Design, build, test, and maintain cloud applications on Azure.', url: 'https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/' }
+  ],
+  "software developer": [
+    { icon: '⚙️', title: 'Meta Backend Developer Certificate', desc: 'Learn backend frameworks, APIs, databases, and servers.', url: 'https://www.coursera.org/professional-certificates/meta-back-end-developer' },
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' }
+  ],
+  "frontend developer": [
+    { icon: '🎨', title: 'Meta Frontend Developer Certificate', desc: 'Learn React, HTML, CSS, JavaScript, and responsive design.', url: 'https://www.coursera.org/professional-certificates/meta-front-end-developer' },
+    { icon: '✨', title: 'Figma UI/UX Design Essentials', desc: 'Learn UI/UX design principles, wireframing, and Figma prototyping.', url: 'https://www.coursera.org/specializations/ui-ux-design' }
+  ],
+  "react developer": [
+    { icon: '⚛️', title: 'Advanced React Specialization', desc: 'Master component patterns, state management, and Next.js.', url: 'https://www.coursera.org/learn/react-basics' },
+    { icon: '🎨', title: 'Meta Frontend Developer Certificate', desc: 'Learn React, HTML, CSS, JavaScript, and responsive design.', url: 'https://www.coursera.org/professional-certificates/meta-front-end-developer' }
+  ],
+  "web designing": [
+    { icon: '🎨', title: 'UI/UX Design Specialization (Coursera)', desc: 'Learn UI/UX principles, Figma, and user research.', url: 'https://www.coursera.org/specializations/ui-ux-design' },
+    { icon: '💻', title: 'Responsive Web Design (FreeCodeCamp)', desc: 'Learn modern CSS layouts, flexbox, grid, and accessibility.', url: 'https://www.freecodecamp.org/learn/2022/responsive-web-design/' }
+  ],
+  "full stack developer": [
+    { icon: '🥞', title: 'Full Stack Web Development (Coursera)', desc: 'Learn frontend, backend, database integration, and cloud deploy.', url: 'https://www.coursera.org/specializations/full-stack-react' },
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' }
+  ],
+  "cloud engineer": [
+    { icon: '☁️', title: 'AWS Certified Solutions Architect', desc: 'Industry standard certification for AWS cloud architectures.', url: 'https://aws.amazon.com/certification/certified-solutions-architect-associate/' },
+    { icon: '☸️', title: 'Certified Kubernetes Administrator (CKA)', desc: 'Demonstrate your Kubernetes container orchestration skills.', url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/' }
+  ],
+  "devops": [
+    { icon: '⚙️', title: 'DevOps on AWS Specialization', desc: 'Learn CI/CD, infrastructure as code, and monitoring on AWS.', url: 'https://www.coursera.org/specializations/aws-devops' },
+    { icon: '☸️', title: 'Certified Kubernetes Administrator (CKA)', desc: 'Demonstrate your Kubernetes container orchestration skills.', url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/' }
+  ],
+  "site reliability engineer": [
+    { icon: '☸️', title: 'Certified Kubernetes Administrator (CKA)', desc: 'Demonstrate your Kubernetes container orchestration skills.', url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/' },
+    { icon: '📈', title: 'Site Reliability Engineering (Google)', desc: 'Learn Google’s SRE principles, SLIs/SLOs, and postmortems.', url: 'https://www.coursera.org/learn/google-sre' }
+  ],
+  "cybersecurity analyst": [
+    { icon: '🛡️', title: 'CompTIA Security+ Certification', desc: 'Global certification for foundational cybersecurity skills.', url: 'https://www.comptia.org/certifications/security' },
+    { icon: '🕵️', title: 'Certified Ethical Hacker (CEH)', desc: 'Learn penetration testing and vulnerability assessment.', url: 'https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/' }
+  ],
+  "network security engineer": [
+    { icon: '🛡️', title: 'CompTIA Security+ Certification', desc: 'Global certification for foundational cybersecurity skills.', url: 'https://www.comptia.org/certifications/security' },
+    { icon: '🔌', title: 'Cisco CCNA Certification', desc: 'Validate your networking fundamentals and IP connectivity.', url: 'https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html' }
+  ],
+  "data science": [
+    { icon: '📊', title: 'Google Data Analytics Professional Certificate', desc: 'Learn data visualization, cleaning, and SQL analysis.', url: 'https://www.coursera.org/professional-certificates/google-data-analytics' },
+    { icon: '🔬', title: 'IBM Data Science Professional Certificate', desc: 'Master Python, SQL, data analysis, and machine learning.', url: 'https://www.coursera.org/professional-certificates/ibm-data-science' }
+  ],
+  "database": [
+    { icon: '💾', title: 'Google Database Engineer Certificate', desc: 'Learn SQL, database design, normalization, and optimization.', url: 'https://www.coursera.org/professional-certificates/meta-database-engineer' },
+    { icon: '📊', title: 'Google Data Analytics Professional Certificate', desc: 'Learn data visualization, cleaning, and SQL analysis.', url: 'https://www.coursera.org/professional-certificates/google-data-analytics' }
+  ],
+  "database administrator": [
+    { icon: '💾', title: 'Oracle Database Administration Certification', desc: 'Validate database installation, security, and management skills.', url: 'https://education.oracle.com/oracle-database-administration-i/pexam_1Z0-082' },
+    { icon: '☁️', title: 'AWS Certified Database Specialty', desc: 'Showcase expertise in design and management of AWS databases.', url: 'https://aws.amazon.com/certification/certified-database-specialty/' }
+  ],
+  "sql developer": [
+    { icon: '💾', title: 'Google Database Engineer Certificate', desc: 'Learn SQL, database design, normalization, and optimization.', url: 'https://www.coursera.org/professional-certificates/meta-database-engineer' },
+    { icon: '📊', title: 'Advanced SQL for Data Analysis (Coursera)', desc: 'Learn window functions, subqueries, and database analysis.', url: 'https://www.coursera.org/learn/sql-for-data-science' }
+  ],
+  "etl developer": [
+    { icon: '⚙️', title: 'Data Engineering Specialization (IBM)', desc: 'Learn ETL pipelines, databases, Spark, and data integration.', url: 'https://www.coursera.org/specializations/ibm-data-engineer' },
+    { icon: '💾', title: 'Google Database Engineer Certificate', desc: 'Learn SQL, database design, normalization, and optimization.', url: 'https://www.coursera.org/professional-certificates/meta-database-engineer' }
+  ],
+  "product manager": [
+    { icon: '🚀', title: 'Google Project Management Certificate', desc: 'Master Agile, Scrum, project planning, and leadership.', url: 'https://www.coursera.org/professional-certificates/google-project-management' },
+    { icon: '📈', title: 'Product Management Foundations', desc: 'Learn product strategy, metrics, and user research.', url: 'https://www.coursera.org/specializations/product-management-foundations' }
+  ],
+  "business analyst": [
+    { icon: '📈', title: 'Google Project Management Certificate', desc: 'Master Agile, Scrum, project planning, and leadership.', url: 'https://www.coursera.org/professional-certificates/google-project-management' },
+    { icon: '📊', title: 'Business Analysis Foundations (Coursera)', desc: 'Learn requirements elicitation, modeling, and UML design.', url: 'https://www.coursera.org/learn/agile-planning-for-software-products' }
+  ],
+  "engineering manager": [
+    { icon: '🚀', title: 'Google Project Management Certificate', desc: 'Master Agile, Scrum, project planning, and leadership.', url: 'https://www.coursera.org/professional-certificates/google-project-management' },
+    { icon: '👥', title: 'Technical Leadership & Mentoring Course', desc: 'Learn how to lead engineering teams toward product goals.', url: 'https://www.coursera.org/learn/strategic-leadership-algorithms' }
+  ],
+  "technical lead": [
+    { icon: '👥', title: 'Technical Leadership & Mentoring Course', desc: 'Learn how to lead engineering teams toward product goals.', url: 'https://www.coursera.org/learn/strategic-leadership-algorithms' },
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' }
+  ],
+  "principal engineer": [
+    { icon: '📐', title: 'System Design Primer Course', desc: 'Learn how to design large-scale distributed systems.', url: 'https://github.com/donnemartin/system-design-primer' },
+    { icon: '👥', title: 'Technical Leadership & Mentoring Course', desc: 'Learn how to lead engineering teams toward product goals.', url: 'https://www.coursera.org/learn/strategic-leadership-algorithms' }
+  ],
+  "qa engineer": [
+    { icon: '🧪', title: 'ISTQB Certified Tester Foundation Level', desc: 'International standard certification for software testers.', url: 'https://www.istqb.org/' },
+    { icon: '🤖', title: 'Automated Software Testing (Coursera)', desc: 'Learn test automation with Selenium, Jest, and Cypress.', url: 'https://www.coursera.org/learn/automated-software-testing' }
+  ],
+  "testing": [
+    { icon: '🧪', title: 'ISTQB Certified Tester Foundation Level', desc: 'International standard certification for software testers.', url: 'https://www.istqb.org/' },
+    { icon: '🤖', title: 'Automated Software Testing (Coursera)', desc: 'Learn test automation with Selenium, Jest, and Cypress.', url: 'https://www.coursera.org/learn/automated-software-testing' }
+  ],
+  "technical writer": [
+    { icon: '✍️', title: 'Google Technical Writing Course', desc: 'Free standard curriculum for technical communication.', url: 'https://developers.google.com/tech-writing' },
+    { icon: '📝', title: 'Writing Technical Documentation (Coursera)', desc: 'Learn API documentation, Markdown, and docs-as-code.', url: 'https://www.coursera.org/learn/technical-writing' }
+  ],
+  "ui/ux designer": [
+    { icon: '🎨', title: 'Google UX Design Professional Certificate', desc: 'Learn user research, wireframing, Figma, and UX principles.', url: 'https://www.coursera.org/professional-certificates/google-ux-design' },
+    { icon: '✨', title: 'Figma UI/UX Design Essentials', desc: 'Learn UI/UX design principles, wireframing, and Figma prototyping.', url: 'https://www.coursera.org/specializations/ui-ux-design' }
+  ],
+  "blockchain": [
+    { icon: '⛓️', title: 'Blockchain Specialization (Coursera)', desc: 'Learn smart contracts, Ethereum, and Solidity programming.', url: 'https://www.coursera.org/specializations/blockchain' },
+    { icon: '💻', title: 'Web3 & Solidity Development Course', desc: 'Develop decentralized applications (dApps) and smart contracts.', url: 'https://freecodecamp.org' }
+  ],
+  "blockchain developer": [
+    { icon: '⛓️', title: 'Blockchain Specialization (Coursera)', desc: 'Learn smart contracts, Ethereum, and Solidity programming.', url: 'https://www.coursera.org/specializations/blockchain' },
+    { icon: '💻', title: 'Web3 & Solidity Development Course', desc: 'Develop decentralized applications (dApps) and smart contracts.', url: 'https://freecodecamp.org' }
+  ]
+};
+
+export const DEFAULT_RECOMMENDATIONS = [
+  { icon: '☁️', title: 'AWS Certified Solutions Architect', desc: 'Bridges gap to Cloud/DevOps trajectories.', url: 'https://aws.amazon.com/certification/certified-solutions-architect-associate/' },
+  { icon: '🧠', title: 'Advanced ML Specialization', desc: 'Strengthens AI Engineer classification.', url: 'https://www.coursera.org/specializations/deep-learning' }
+];
+
+export function getRecommendationsForCareer(careerName) {
+  if (!careerName) return DEFAULT_RECOMMENDATIONS;
+  const normalized = careerName.toLowerCase().trim();
+  return CAREER_RECOMMENDATIONS[normalized] || DEFAULT_RECOMMENDATIONS;
+}
+
 
 export const intelligenceHubMetrics = { avgQualityScore:87.4, estPlacementDays:14, marketAlignment:92 }
 

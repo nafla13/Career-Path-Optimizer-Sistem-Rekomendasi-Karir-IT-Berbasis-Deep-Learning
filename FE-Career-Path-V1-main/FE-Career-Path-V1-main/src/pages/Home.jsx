@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 import {
   ALL_CAREERS, CAREER_DETAILS, careerMatchScores, classificationBreakdown,
-  recommendedOptimizations,
+  getRecommendationsForCareer,
   systemStatus, allResultsForExport, scoreColor
 } from '../utils/mockData'
 import { extractTextFromPDF } from '../utils/pdfParser'
@@ -575,8 +575,14 @@ function ResultsSection({ onReset, data }) {
                 <span>⭐</span>
                 <span className="text-[13px] font-semibold text-gray-700 dark:text-gray-300">Recommended Next Steps</span>
               </div>
-              {recommendedOptimizations.map((opt, i) => (
-                <div key={i} className="flex items-start justify-between gap-3 glass-panel p-3.5 mb-2 last:mb-0">
+              {getRecommendationsForCareer(careers[0]?.title).map((opt, i) => (
+                <a
+                  key={i}
+                  href={opt.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start justify-between gap-3 glass-panel p-3.5 mb-2 last:mb-0 hover:bg-blue-50/40 dark:hover:bg-blue-900/10 transition-colors duration-200 cursor-pointer block"
+                >
                   <div className="flex items-start gap-3">
                     <div className="w-8 h-8 rounded-full bg-blue-50/60 dark:bg-blue-900/20 flex items-center justify-center text-base shrink-0">{opt.icon}</div>
                     <div>
@@ -585,7 +591,7 @@ function ResultsSection({ onReset, data }) {
                     </div>
                   </div>
                   <ChevronRight size={14} className="text-gray-300 shrink-0 mt-0.5" />
-                </div>
+                </a>
               ))}
             </div>
           </div>
